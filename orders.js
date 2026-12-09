@@ -1,6 +1,6 @@
 // orders.js - Product Logic & Lead Times
 window.PRODUCT_ORDER = ["Matcha", "Hojicha", "Strawberry Puree", "Chia Pudding", "Mango Puree", "Vanilla Syrup", "Simple Syrup", "Ice"];
-window.LEAD_2_DAY_ITEMS = ["Vanilla Syrup", "Simple Syrup", "Yuzu Juice"];
+window.LEAD_2_DAY_ITEMS = ["Yuzu Juice"];
 
 window.setTomorrowDate = function() {
     const tom = new Date(); tom.setDate(tom.getDate() + 1);
