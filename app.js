@@ -6,7 +6,7 @@ const PRODUCT_ORDER = [
 ];
 
 // ADDED GRANOLA HERE
-const LEAD_2_DAY_ITEMS = ["Vanilla Syrup", "Simple Syrup", "Yuzu Juice", "Granola"];
+const LEAD_2_DAY_ITEMS = ["Yuzu Juice", "Granola"];
 
 const USERS = [
     { id: 'wynstaff', pw: 'wynstaff', venue: 'WYN', role: 'venue' },
